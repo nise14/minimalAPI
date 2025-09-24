@@ -1,0 +1,35 @@
+@MinimalApiCrudDapper_HostAddress = http://localhost:5008
+
+GET {{MinimalApiCrudDapper_HostAddress}}/persons/
+Accept: application/json
+
+###
+
+GET {{MinimalApiCrudDapper_HostAddress}}/persons/1
+Accept: application/json
+
+###
+
+POST {{MinimalApiCrudDapper_HostAddress}}/persons/
+Content-Type: application/json
+
+{
+    "name":"fsdaf"
+}
+
+###
+
+PUT {{MinimalApiCrudDapper_HostAddress}}/persons/10
+Content-Type: application/json
+
+{
+    "id":"3",
+    "name":"Roberto"
+}
+
+###
+
+DELETE {{MinimalApiCrudDapper_HostAddress}}/persons/3
+Content-Type: application/json
+
+###
